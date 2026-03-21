@@ -12,6 +12,10 @@
     gap: 20px;
     padding: 40px 20px;
 }
+.logo img {
+    height: 80px;   /* increase this */
+    width: auto;    /* keeps proportions */
+}
 
 /* CARD BASE */
 .card {
@@ -66,6 +70,141 @@
 .card:hover {
     transform: scale(1.03);
     transition: 0.3s;
+}
+
+
+
+
+.hero {
+    height: 80vh; /* THIS creates space */
+    background: url("../images/hero.png") no-repeat center center/cover;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+/* Dark overlay for readability */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Content stays above overlay */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+/* Typography */
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+/* Fade animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s ease forwards;
+}
+
+.delay {
+    animation-delay: 0.4s;
+}
+
+.delay2 {
+    animation-delay: 0.8s;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CTA Button */
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    
+    background: #ff7a00;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.cta-btn:hover {
+    background: #e66a00;
+    transform: translateY(-3px);
+}
+
+
+/* Brand layout */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Stack name + tagline */
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Company name */
+.brand-text h1 {
+    margin: 10;
+    font-size: 60px; /* increase size */
+    font-weight: 700;
+    color: white; /* visible on hero */
+}
+
+
+}
+
+/* Tagline */
+
+.tagline {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.8); /* soft white */
+    text-transform: uppercase;
+}
+@media (max-width: 768px) {
+    .hero {
+        height: 60vh;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
 }
 
 @media (max-width: 768px) {

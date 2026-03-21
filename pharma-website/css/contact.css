@@ -46,3 +46,89 @@ cursor: pointer;
 form button {
 background: #1565c0;
 }
+/* TOP BAR */
+.top-bar {
+    background: #111;
+    color: white;
+    text-align: right;
+    padding: 6px 20px;
+    font-size: 14px;
+}
+
+.top-bar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.contact-hero {
+    height: 45vh;
+    background: url("images/contact.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.contact-hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.contact-hero p {
+    font-size: 16px;
+    color: #ddd;
+}
+
+/* SMOOTH ANIMATION */
+.contact-hero h1,
+.contact-hero p {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards;
+}
+
+.contact-hero p {
+    animation-delay: 0.3s;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .top-bar {
+        text-align: center;
+    }
+
+    .contact-hero {
+        height: 30vh;
+    }
+
+    .contact-hero h1 {
+        font-size: 26px;
+    }
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
