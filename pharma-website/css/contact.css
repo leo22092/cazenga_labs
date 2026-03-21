@@ -1,0 +1,48 @@
+/* Contact Form Container */
+form {
+max-width: 500px;
+margin: 40px auto;
+padding: 25px;
+border: 1px solid #ccc;
+background: #ffffff;
+border-radius: 5px;
+}
+
+/* Labels */
+form label {
+margin-top: 10px;
+font-weight: bold;
+}
+
+/* Inputs */
+form input,
+form textarea {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+border: 1px solid #999;
+border-radius: 3px;
+font-size: 14px;
+}
+
+/* Textarea */
+form textarea {
+height: 120px;
+resize: vertical;
+}
+
+/* Button */
+form button {
+margin-top: 15px;
+padding: 10px;
+background: #1e88e5;
+color: white;
+border: none;
+border-radius: 3px;
+cursor: pointer;
+}
+
+/* Button Hover */
+form button {
+background: #1565c0;
+}
