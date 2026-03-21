@@ -38,7 +38,7 @@ height: 40px;
 
 /* Hero */
 .hero {
-background: url('../images/hero.jpg') no-repeat center center/cover;
+background: url('../images/hero.png') no-repeat center center/cover;
 position: relative;
 color: white;
 text-align: center;
@@ -150,6 +150,35 @@ padding: 20px;
 background: #1e88e5;
 color: white;
 margin-top: 40px;
+}
+
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    height: 45px;
+}
+
+.brand-text h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 12px;
+    color: #e3f2fd; /* light blue tone */
+    letter-spacing: 0.5px;
+}
+
+.tagline {
+    font-style: italic;
+    opacity: 0.9;
 }
 
 /* ================= MOBILE RESPONSIVE ================= */
