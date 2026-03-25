@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Business - Cazenga Labs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/business.css">
+    <script src="js/site-data.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="images/logo.png" alt="Cazenga Labs logo" class="logo">
+        <div class="brand-text">
+            <h1 class="visually-hidden">Cazenga Labs</h1>
+            <img src="images/cazenga-text.svg" alt="Cazenga Labs text" class="logo">
+            <p class="tagline">Caring for a New World</p>
+        </div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="business.html" class="active">Our Business</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<div class="top-bar">
+    <a href="#" data-inject="phone">📞 Loading...</a>
+    <a href="#" data-inject="email">📧 Loading...</a>
+</div>
+
+<section class="business-hero fade-in">
+    <div class="hero-content">
+        <h1>Our Specialities</h1>
+        <p>Discover our wide range of tailored therapeutic excellence.</p>
+    </div>
+</section>
+
+<section class="container products-section fade-in">
+    <h2>Medical Specialties</h2>
+    <div id="specialty-grid" class="specialty-grid">
+        <!-- Specialties injected by main.js -->
+    </div>
+</section>
+
+<footer>
+    <div class="social-links">
+        <a href="#" data-inject="whatsapp" target="_blank" class="social-icon" title="WhatsApp">💬</a>
+        <a href="#" data-inject="linkedin" target="_blank" class="social-icon" title="LinkedIn">🔗</a>
+        <a href="#" data-inject="facebook" target="_blank" class="social-icon" title="Facebook">📘</a>
+    </div>
+    <p style="margin-top: 15px;">&copy; <span id="current-year"></span> Cazenga Labs. All Rights Reserved.</p>
+</footer>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+<!--AuthorLeo22092-->
+</body>
+</html>

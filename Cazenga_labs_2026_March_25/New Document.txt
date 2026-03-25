@@ -1,0 +1,41 @@
+﻿Date 23/03/2026
+Dear Sir/Madam,
+
+Basic professional looking Website building project for cazenga labs  is Completed in 4 days time as promised,
+
+Site is built to be fast and light weight so it can be hosted cheap and easy,loads faster,with professional looking UI.
+
+This project is arranged such that the website can be maintained by a staff without technical background.
+
+All details like mail,adresses,phone numbers all the text given in site  etc. are kept in single file for ease of editing.(can be edited from site-data.js)
+
+https://cazengalabs.netlify.app/ 
+
+Corrections asked by client were completed like,
+	1.Making site Mobile friendly.
+	2.Making contact us/Queries form interactive--> Details will be sent to hr@cazengalabs.com (can be edited from site-data.js)
+		note : It is advised to keep a seperate email.id for accepting response from website.
+	3.Career page fixing ....Apply for job1 button will point to linked in page for job1.	(can be edited from site-data.js)
+	4.Business product pages completed with dummy data.					(can be edited from site-data.js)
+	5.Watsapp Linked in FB pages link introduced.						(can be edited from site-data.js)
+	6.Finding and Fxing the font of Company name
+
+
+
+
+
+Option 1.you can proceed with netlify("https://cazengalabs.netlify.app/") for the time being no charges to be paid. Site is currently up and running no further intervention required.
+
+
+Option 2. you can proceed with professional domain name(address) purchase from hostinger,cloudfare etc.
+(for your convinince of comparing I checked in"cloudfare" it costs nearly 1000 rupees for the address "https://cazengalabs.com" others charge more after first year.) 
+ 
+My job was to build the site(which is completely working),maintaining the site with relevant details time to time is not my legal responsibility.
+
+
+No advances were taken before starting work as a symbol of goodwill, Please proceed with payment as soon as possible to the UPIID   abhin-1@ptyes
+
+If needed i can handover and setup the project to one of your staffs with details via google meet.Setup an account with company mail and transfer the project.
+
+Yours Faithfully,
+Abhin Shankar 

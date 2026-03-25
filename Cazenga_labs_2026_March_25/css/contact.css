@@ -1,0 +1,75 @@
+/* css/contact.css */
+
+.contact-hero {
+    background: linear-gradient(rgba(15, 118, 110, 0.85), rgba(15, 118, 110, 0.85)), url('../images/hero.png') no-repeat center center/cover;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.contact-hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.contact-container {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+form {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+    display: block;
+    font-size: 14px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 20px;
+    font-family: inherit;
+    font-size: 15px;
+    background: #f8fafc;
+    transition: var(--transition);
+}
+
+form input:focus, form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(0, 90, 156, 0.1);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: var(--radius);
+    margin-top: 10px;
+}

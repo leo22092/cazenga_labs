@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Careers - PharmaCo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/career.css">
+    <script src="js/site-data.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body>
+
+<div class="top-bar">
+    <a href="#" data-inject="phone">📞 Loading...</a>
+    <a href="#" data-inject="email">📧 Loading...</a>
+</div>
+
+<header>
+    <div class="brand">
+        <img src="images/logo.png" alt="Cazenga Labs logo" class="logo">
+        <div class="brand-text">
+            <h1 class="visually-hidden">Cazenga Labs</h1>
+            <img src="images/cazenga-text.svg" alt="Cazenga Labs text" class="logo">
+            <p class="tagline">Caring for a New World</p>
+        </div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="business.html">Our Business</a>
+        <a href="careers.html" class="active">Careers</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="career-hero fade-in">
+    <div class="hero-content">
+        <h1>Careers</h1>
+        <p>Join our team and contribute to better healthcare.</p>
+        <a href="#" class="linkedin-link" data-inject="linkedin" target="_blank">View our LinkedIn</a>
+    </div>
+</section>
+
+
+
+<section class="careers-section">
+    <h2>Current Openings</h2>
+
+    <div id="job-grid" class="career-grid">
+        <!-- Jobs injected by main.js -->
+    </div>
+</section>
+
+<section class="open-positions-sec fade-in">
+    <div class="container">
+        <h3>Other Open Positions</h3>
+        <ul id="open-positions-list">
+            <!-- Positions injected by main.js -->
+        </ul>
+        <p class="email-resume">Email your resume to: <a href="#" data-inject="email">hr@pharmaco.com</a></p>
+    </div>
+</section>
+
+<footer>
+    <div class="social-links">
+        <a href="#" data-inject="whatsapp" target="_blank" class="social-icon" title="WhatsApp">💬</a>
+        <a href="#" data-inject="linkedin" target="_blank" class="social-icon" title="LinkedIn">🔗</a>
+        <a href="#" data-inject="facebook" target="_blank" class="social-icon" title="Facebook">📘</a>
+    </div>
+    <p style="margin-top: 15px;">&copy; <span id="current-year"></span> Cazenga Labs. All Rights Reserved.</p>
+</footer>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+

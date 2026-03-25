@@ -1,0 +1,80 @@
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/contact.css">
+<script src="js/site-data.js"></script>
+<script src="js/main.js"></script>
+</head>
+<body>
+
+<div class="top-bar">
+    <a href="#" data-inject="phone">📞 Loading...</a>
+    <a href="#" data-inject="email">📧 Loading...</a>
+</div>
+
+<header>
+    <div class="brand">
+        <img src="images/logo.png" alt="Cazenga Labs logo" class="logo">
+        <div class="brand-text">
+            <h1 class="visually-hidden">Cazenga Labs</h1>
+            <img src="images/cazenga-text.svg" alt="Cazenga Labs text" class="logo">
+            <p class="tagline">Caring for a New World</p>
+        </div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="business.html">Our Business</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-hero fade-in">
+    <div class="contact-hero-content">
+        <h1>Contact Us</h1>
+        <p>We’re here to assist you. Reach out for business inquiries or support.</p>
+    </div>
+</section>
+
+<section class="contact-container fade-in">
+
+
+```
+<form action="https://formsubmit.co/hr@cazengalabs.in" method="POST">
+    <input type="hidden" name="form-name" value="contact">
+
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" required>
+
+    <label for="phone">Phone</label>
+    <input type="text" name="phone" id="phone">
+
+    <label for="message">Message</label>
+    <textarea name="message" id="message" required></textarea>
+
+    <button type="submit">Submit</button>
+</form>
+
+</section>
+
+<footer>
+    <div class="social-links">
+        <a href="#" data-inject="whatsapp" target="_blank" class="social-icon" title="WhatsApp">💬</a>
+        <a href="#" data-inject="linkedin" target="_blank" class="social-icon" title="LinkedIn">🔗</a>
+        <a href="#" data-inject="facebook" target="_blank" class="social-icon" title="Facebook">📘</a>
+    </div>
+    <p style="margin-top: 15px;">&copy; <span id="current-year"></span> Cazenga Labs. All Rights Reserved.</p>
+</footer>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+<!--AuthorLeo22092-->
+</body>
+
